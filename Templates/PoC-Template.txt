@@ -1,0 +1,10 @@
+Finding ID:
+Lab:
+Endpoint:
+Method:
+Test account/role (non-sensitive):
+Request / payload (sanitize secrets):
+Observed response:
+Expected secure behavior:
+Proof / impact:
+Reproduction notes:
